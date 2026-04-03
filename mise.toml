@@ -1,12 +1,6 @@
-[tools]
-go = "latest"
-node = "latest"
-pnpm = "latest"
-svu = "latest"
-watchexec = "latest"
-
-[hooks]
-postinstall = "npx corepack enable"
+# Tools are provided by the Nix flake dev shell.
+# Enter the shell with: nix develop
+# Or use direnv with: echo "use flake" > .envrc && direnv allow
 
 [tasks.setup]
 description = "Set up the project (install all dependencies, generate code)"
